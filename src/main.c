@@ -34,6 +34,8 @@ int main() {
 
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
-
+    printf("\n--- Test de la fonction puissance ---\n");
+    printf("Puissance : %.2f ^ %d = %.2f\n", 2.0, 3, puissance(2.0, 3));
+    printf("Puissance negative : %.2f ^ %d = %.2f\n", 2.0, -2, puissance(2.0, -2));
     return 0;
 }
