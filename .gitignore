@@ -1,0 +1,9 @@
+*.o
+*.exe
+calculatrice
+build/
+dist/
+env/
+.vscode/
+.idea/
+*.swp
